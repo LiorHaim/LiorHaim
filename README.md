@@ -1,46 +1,24 @@
-<h1 align="center">Hi, I'm Lior 👋</h1>
+<h1>Lior Haim</h1>
 
-<p align="center">
-  <strong>Senior Solutions Architect @ Red Hat</strong><br/>
-  I build internal developer platforms and the AI agents that work inside them.
-</p>
+**I build internal developer platforms, and the AI agents that work inside them.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="Red Hat"/>
-  <img src="https://img.shields.io/badge/AI%20Agents-6E56CF?style=for-the-badge&logo=anthropic&logoColor=white" alt="AI Agents"/>
-  <img src="https://img.shields.io/badge/Backstage-9BF0E1?style=for-the-badge&logo=backstage&logoColor=black" alt="Backstage"/>
-  <img src="https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white" alt="OpenShift"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-</p>
+<img src="https://img.shields.io/badge/OpenShift%20AI-EE0000?style=flat&logo=redhat&logoColor=white"/> <img src="https://img.shields.io/badge/Backstage-9BF0E1?style=flat&logo=backstage&logoColor=black"/> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/Llama%20Stack-0467DF?style=flat&logo=meta&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
 
----
+Everything here came out of real field work: plugins built against real constraints, templates running in real clusters, POCs that had to survive a review.
 
-- 🤖 **Building** agent skills, RAG pipelines and agentic workflows on OpenShift AI
-- 🔭 **Working on** internal developer platforms with Red Hat Developer Hub and Backstage
-- 💬 **Ask me about** agent skill design, retrieval pipelines, Backstage software templates, dynamic plugins, platform RBAC
-- 🧰 **Most of this profile is field work:** guides written while doing the work, plugins built against real constraints, POCs that had to survive a review
+### What I'm building right now
+- **Agent skills** that let coding agents build platform components the right way, the first time
+- **Agentic workflows and RAG pipelines** running on OpenShift AI, not in a notebook
+- **Developer portals** on Red Hat Developer Hub / Backstage that teams actually adopt
 
-## 🛠️ Tech
+### How I work
+- Start from the constraint, not the demo
+- If it can't run in the customer's cluster, it's not done
+- Agents get guardrails and a human in the loop before they get autonomy
 
-<p>
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=anthropic&logoColor=white" alt="Claude Code"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/Llama%20Stack-0467DF?style=flat&logo=meta&logoColor=white" alt="Llama Stack"/>
-  <img src="https://img.shields.io/badge/OpenShift%20AI-EE0000?style=flat&logo=redhat&logoColor=white" alt="OpenShift AI"/>
-  <img src="https://img.shields.io/badge/Backstage-9BF0E1?style=flat&logo=backstage&logoColor=black" alt="Backstage"/>
-  <img src="https://img.shields.io/badge/OpenShift-EE0000?style=flat&logo=redhatopenshift&logoColor=white" alt="OpenShift"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-  <img src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat&logo=argo&logoColor=white" alt="Argo CD"/>
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white" alt="Terraform"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-</p>
+### Ask me about
+Agent skill design · RAG pipelines · Backstage templates and dynamic plugins · platform RBAC
 
-## 🤝 Connect
+More repos coming out of private soon.
 
-<p>
-  <a href="https://www.linkedin.com/in/lior-haim-lh"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:Lior.haim4@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/lior-haim-lh)
